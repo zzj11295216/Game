@@ -1,0 +1,96 @@
+[gd_scene format=3 uid="uid://ddw8eu16j846s"]
+
+[ext_resource type="FontFile" uid="uid://d0y68lcbv3q1c" path="res://1 Frogger - 青蛙过河/课程素材/fonts/Better VCR 9.0.1.ttf" id="1_0fbet"]
+[ext_resource type="Script" uid="uid://diae7ykr3dla2" path="res://control.gd" id="1_qtu10"]
+[ext_resource type="Texture2D" uid="uid://ceh2tru34xbnw" path="res://1 Frogger - 青蛙过河/课程素材/graphics/player/player_simple.png" id="2_62e2m"]
+[ext_resource type="FontFile" uid="uid://bvhai6scsf6qa" path="res://1 Frogger - 青蛙过河/课程素材/fonts/Crackman.otf" id="4_ee4bf"]
+[ext_resource type="AudioStream" uid="uid://bym4dpyoy435w" path="res://1 Frogger - 青蛙过河/课程素材/audio/SPANK PAGE - だませない孤独 (无法欺瞒的孤独感).mp3" id="5_kbped"]
+
+[node name="Control" type="Control" unique_id=1378416603]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_qtu10")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1815750419]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.6862745, 0.29803923, 0.25882354, 1)
+
+[node name="Label" type="Label" parent="." unique_id=415240650]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -394.0
+offset_top = -94.0
+offset_right = 394.0
+offset_bottom = -210.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_0fbet")
+theme_override_font_sizes/font_size = 150
+text = "The Boy"
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=730752348]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -57.0
+offset_top = -20.0
+offset_right = 43.0
+offset_bottom = 80.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_62e2m")
+
+[node name="Label2" type="Label" parent="." unique_id=489250218]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -46.0
+offset_top = 349.0
+offset_right = 46.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_0fbet")
+theme_override_font_sizes/font_size = 25
+text = "最快时间：500"
+
+[node name="Label3" type="Label" parent="." unique_id=822940773]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.905
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -70.5
+offset_top = -23.0
+offset_right = 70.5
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("4_ee4bf")
+theme_override_font_sizes/font_size = 20
+text = "按  空白键 开启游戏"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=355565151]
+stream = ExtResource("5_kbped")
+volume_db = -5.5
+autoplay = true
+parameters/looping = true

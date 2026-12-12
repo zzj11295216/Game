@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://c82ue3hnpgyfm"]
+
+[ext_resource type="Script" uid="uid://dlmxyxm6uueb3" path="res://lose.gd" id="1_pl8j0"]
+[ext_resource type="FontFile" uid="uid://d0y68lcbv3q1c" path="res://1 Frogger - 青蛙过河/课程素材/fonts/Better VCR 9.0.1.ttf" id="1_rtc1j"]
+[ext_resource type="AudioStream" uid="uid://c5x67ip7jfsty" path="res://1 Frogger - 青蛙过河/课程素材/audio/Aimer - Ref#rain.mp3" id="3_46blr"]
+
+[node name="Lose" type="Control" unique_id=139609717]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_pl8j0")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=385823465]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.43134022, 0.43134025, 0.43134025, 1)
+
+[node name="Label" type="Label" parent="." unique_id=1111210394]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.247
+anchor_right = 0.5
+anchor_bottom = 0.42400002
+offset_left = -450.0
+offset_top = -11.5
+offset_right = 450.0
+offset_bottom = -0.1960144
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_rtc1j")
+theme_override_font_sizes/font_size = 100
+text = "You are Lose"
+
+[node name="Label2" type="Label" parent="." unique_id=1272165392]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -21.0
+offset_right = 20.0
+offset_bottom = 21.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_rtc1j")
+theme_override_font_sizes/font_size = 30
+text = "1"
+
+[node name="Label3" type="Label" parent="." unique_id=1255256012]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.78
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -82.0
+offset_top = -28.0
+offset_right = 82.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_font_sizes/font_size = 20
+text = "按 R 返回开始页面"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1197735420]
+stream = ExtResource("3_46blr")
+volume_db = -10.0
+autoplay = true
+parameters/looping = true

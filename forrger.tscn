@@ -1,0 +1,349 @@
+[gd_scene format=3 uid="uid://b2appu5x3pjaf"]
+
+[ext_resource type="Script" uid="uid://dqnl0yqfwaa7d" path="res://forrger.gd" id="1_13hj1"]
+[ext_resource type="Texture2D" uid="uid://bjb1osv1eykv4" path="res://1 Frogger - 青蛙过河/课程素材/graphics/map.png" id="1_xjqmo"]
+[ext_resource type="PackedScene" uid="uid://ba6440v43sqsw" path="res://tree_1.tscn" id="2_gyv1e"]
+[ext_resource type="PackedScene" uid="uid://bo4opnevbgyhh" path="res://player.tscn" id="3_h3ac6"]
+[ext_resource type="PackedScene" uid="uid://3xcauy4iaxa8" path="res://house.tscn" id="4_ogb5r"]
+[ext_resource type="Script" uid="uid://bj1x8bk5ob50h" path="res://area_2d.gd" id="5_lu54a"]
+[ext_resource type="Texture2D" uid="uid://bs76texfor217" path="res://1 Frogger - 青蛙过河/课程素材/graphics/objects/line.png" id="7_upatt"]
+[ext_resource type="Texture2D" uid="uid://btseax83xj2mb" path="res://1 Frogger - 青蛙过河/课程素材/graphics/objects/bin.png" id="8_821r2"]
+[ext_resource type="Texture2D" uid="uid://dggd1hd6ske63" path="res://1 Frogger - 青蛙过河/课程素材/graphics/objects/sign.png" id="8_tlu8l"]
+[ext_resource type="Texture2D" uid="uid://cq86eqyurtcsh" path="res://1 Frogger - 青蛙过河/课程素材/graphics/objects/tree potted.png" id="9_2f6o2"]
+[ext_resource type="Texture2D" uid="uid://dmgrh1dofd1g" path="res://1 Frogger - 青蛙过河/课程素材/graphics/objects/taxi.png" id="9_weioy"]
+[ext_resource type="Texture2D" uid="uid://bpdmeuey6yfme" path="res://1 Frogger - 青蛙过河/课程素材/graphics/objects/red car.png" id="10_pnngn"]
+[ext_resource type="Texture2D" uid="uid://biejjap3541x5" path="res://1 Frogger - 青蛙过河/课程素材/graphics/objects/traffic.png" id="11_821r2"]
+[ext_resource type="Texture2D" uid="uid://tf3hwcti8mr4" path="res://1 Frogger - 青蛙过河/课程素材/graphics/objects/light.png" id="12_2f6o2"]
+[ext_resource type="PackedScene" uid="uid://bjd6nry64phhj" path="res://tree_4.tscn" id="12_630u7"]
+[ext_resource type="Texture2D" uid="uid://b8j2p8xxmlln8" path="res://1 Frogger - 青蛙过河/课程素材/graphics/objects/box3.png" id="13_630u7"]
+[ext_resource type="Texture2D" uid="uid://c8b01l3uqhd5f" path="res://1 Frogger - 青蛙过河/课程素材/graphics/objects/house3.png" id="13_l4p3q"]
+[ext_resource type="Texture2D" uid="uid://dqk8rao7v0xf5" path="res://1 Frogger - 青蛙过河/课程素材/graphics/objects/box2.png" id="14_l4p3q"]
+[ext_resource type="Texture2D" uid="uid://cii2cfnfs2x07" path="res://1 Frogger - 青蛙过河/课程素材/graphics/objects/box1.png" id="15_i4san"]
+[ext_resource type="Texture2D" uid="uid://bbfakcaojyji6" path="res://1 Frogger - 青蛙过河/课程素材/graphics/objects/green car.png" id="16_lbxwn"]
+[ext_resource type="Texture2D" uid="uid://cjnxnr15xb5a0" path="res://1 Frogger - 青蛙过河/课程素材/graphics/objects/bench.png" id="17_sov3t"]
+[ext_resource type="Texture2D" uid="uid://bdq147yp0m5oi" path="res://1 Frogger - 青蛙过河/课程素材/graphics/objects/barrier.png" id="18_cvto3"]
+[ext_resource type="FontFile" uid="uid://d0y68lcbv3q1c" path="res://1 Frogger - 青蛙过河/课程素材/fonts/Better VCR 9.0.1.ttf" id="23_2f6o2"]
+[ext_resource type="AudioStream" uid="uid://b75cpu7o6x6sj" path="res://1 Frogger - 青蛙过河/课程素材/audio/陈奕迅 - 一丝不挂.mp3" id="24_630u7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_s2xhk"]
+size = Vector2(393, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_neas0"]
+size = Vector2(20, 604)
+
+[node name="Forrger" type="Node2D" unique_id=1021073289]
+script = ExtResource("1_13hj1")
+metadata/_edit_horizontal_guides_ = [-319.0, 319.0, -186.0]
+metadata/_edit_vertical_guides_ = [-192.0, 193.0]
+
+[node name="zhuti" type="Sprite2D" parent="." unique_id=307726686]
+texture = ExtResource("1_xjqmo")
+
+[node name="Finished" type="Area2D" parent="." unique_id=2012331789]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("5_lu54a")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Finished" unique_id=181782569]
+position = Vector2(6, -10)
+scale = Vector2(1.011615, 0.9319854)
+polygon = PackedVector2Array(-166, -200, 170, -203, 172, -135, 1.9770365, -131.9763, -167, -139)
+
+[node name="Timer" type="Node" parent="." unique_id=828996575]
+
+[node name="carTimer" type="Timer" parent="Timer" unique_id=1245560244]
+wait_time = 0.5
+autostart = true
+
+[node name="yunxingTimer" type="Timer" parent="Timer" unique_id=498091722]
+autostart = true
+
+[node name="kqq_topanddowm" type="StaticBody2D" parent="." unique_id=1958472566]
+collision_layer = 8
+collision_mask = 0
+
+[node name="kqq1" type="CollisionShape2D" parent="kqq_topanddowm" unique_id=499533238]
+position = Vector2(-1, -224)
+shape = SubResource("RectangleShape2D_s2xhk")
+
+[node name="kqq2" type="CollisionShape2D" parent="kqq_topanddowm" unique_id=752968167]
+position = Vector2(-2, 313)
+shape = SubResource("RectangleShape2D_s2xhk")
+
+[node name="kqq_leftandright" type="StaticBody2D" parent="." unique_id=1803210166]
+collision_layer = 8
+collision_mask = 0
+
+[node name="kqq1" type="CollisionShape2D" parent="kqq_leftandright" unique_id=1955106524]
+position = Vector2(192, 16)
+shape = SubResource("RectangleShape2D_neas0")
+
+[node name="kqq2" type="CollisionShape2D" parent="kqq_leftandright" unique_id=321813522]
+position = Vector2(-188, 21)
+shape = SubResource("RectangleShape2D_neas0")
+
+[node name="duixiang" type="Node2D" parent="." unique_id=114494891]
+
+[node name="Player" parent="duixiang" unique_id=1741696668 instance=ExtResource("3_h3ac6")]
+
+[node name="House" parent="duixiang" unique_id=1025713903 instance=ExtResource("4_ogb5r")]
+position = Vector2(-34, -268)
+
+[node name="Line" type="Sprite2D" parent="duixiang" unique_id=908036032]
+position = Vector2(15, -219)
+texture = ExtResource("7_upatt")
+
+[node name="yizi" type="Node" parent="duixiang" unique_id=1581190968]
+
+[node name="Bench" type="Sprite2D" parent="duixiang/yizi" unique_id=213188317]
+position = Vector2(-15, 203.00002)
+rotation = 1.5358897
+scale = Vector2(1.215, 1.215)
+texture = ExtResource("17_sov3t")
+
+[node name="Bench" type="Sprite2D" parent="duixiang/yizi/Bench" unique_id=2118438483]
+position = Vector2(-0.01983273, 9.785696)
+rotation = 0.008726646
+scale = Vector2(1.009112, 0.9484702)
+texture = ExtResource("17_sov3t")
+
+[node name="Bench2" type="Sprite2D" parent="duixiang/yizi" unique_id=695668053]
+position = Vector2(80, 201)
+rotation = 1.5446163
+scale = Vector2(1.476225, 1.476225)
+texture = ExtResource("17_sov3t")
+
+[node name="Bench" type="Sprite2D" parent="duixiang/yizi/Bench2" unique_id=574413376]
+position = Vector2(-0.01983273, 9.785696)
+rotation = 0.008726646
+scale = Vector2(1.009112, 0.9484702)
+texture = ExtResource("17_sov3t")
+
+[node name="Bin4" type="Sprite2D" parent="duixiang/yizi" unique_id=1582156970]
+position = Vector2(2, 203)
+texture = ExtResource("8_821r2")
+
+[node name="Bin" type="Sprite2D" parent="duixiang/yizi" unique_id=1350062882]
+position = Vector2(104, 203)
+texture = ExtResource("8_821r2")
+
+[node name="Bin2" type="Sprite2D" parent="duixiang/yizi" unique_id=557779845]
+position = Vector2(108, -199)
+texture = ExtResource("8_821r2")
+
+[node name="Bin3" type="Sprite2D" parent="duixiang/yizi" unique_id=1806952089]
+position = Vector2(-76, -199)
+texture = ExtResource("8_821r2")
+
+[node name="Bench3" type="Sprite2D" parent="duixiang/yizi" unique_id=679101291]
+position = Vector2(108, -213)
+texture = ExtResource("17_sov3t")
+
+[node name="Bench4" type="Sprite2D" parent="duixiang/yizi" unique_id=522944455]
+position = Vector2(-75, -213)
+texture = ExtResource("17_sov3t")
+flip_h = true
+
+[node name="treepo" type="Node" parent="duixiang" unique_id=1086784756]
+
+[node name="TreePotted" type="Sprite2D" parent="duixiang/treepo" unique_id=1309800689]
+position = Vector2(-97, -202)
+texture = ExtResource("9_2f6o2")
+
+[node name="TreePotted3" type="Sprite2D" parent="duixiang/treepo" unique_id=682882065]
+position = Vector2(-142, -202)
+texture = ExtResource("9_2f6o2")
+
+[node name="TreePotted4" type="Sprite2D" parent="duixiang/treepo" unique_id=1665579874]
+position = Vector2(161, -201)
+texture = ExtResource("9_2f6o2")
+
+[node name="TreePotted2" type="Sprite2D" parent="duixiang/treepo" unique_id=39663462]
+position = Vector2(130, -201)
+texture = ExtResource("9_2f6o2")
+
+[node name="Barrier" type="Sprite2D" parent="duixiang" unique_id=1143255084]
+position = Vector2(161, 74)
+texture = ExtResource("18_cvto3")
+
+[node name="Barrier2" type="Sprite2D" parent="duixiang" unique_id=642779708]
+position = Vector2(-76, 69)
+texture = ExtResource("18_cvto3")
+
+[node name="Tree" type="Node" parent="duixiang" unique_id=1034627189]
+
+[node name="Tree1" parent="duixiang/Tree" unique_id=632997194 instance=ExtResource("2_gyv1e")]
+position = Vector2(-351, -39)
+
+[node name="Tree2" parent="duixiang/Tree" unique_id=698806600 instance=ExtResource("2_gyv1e")]
+position = Vector2(-153, -225)
+
+[node name="Tree3" parent="duixiang/Tree" unique_id=2076797365 instance=ExtResource("2_gyv1e")]
+position = Vector2(-444, -38)
+
+[node name="Tree4" parent="duixiang/Tree" unique_id=427038636 instance=ExtResource("12_630u7")]
+position = Vector2(-150, 266)
+
+[node name="Tree5" parent="duixiang/Tree" unique_id=801896321 instance=ExtResource("12_630u7")]
+position = Vector2(-59, 263)
+
+[node name="Tree6" parent="duixiang/Tree" unique_id=1033221002 instance=ExtResource("12_630u7")]
+position = Vector2(21, 211)
+
+[node name="Tree8" parent="duixiang/Tree" unique_id=387280272 instance=ExtResource("12_630u7")]
+position = Vector2(107, 253)
+
+[node name="Tree9" parent="duixiang/Tree" unique_id=1304384546 instance=ExtResource("12_630u7")]
+position = Vector2(67, 228)
+
+[node name="Tree10" parent="duixiang/Tree" unique_id=1083374579 instance=ExtResource("12_630u7")]
+position = Vector2(33, 253)
+
+[node name="Tree7" parent="duixiang/Tree" unique_id=1400875717 instance=ExtResource("12_630u7")]
+position = Vector2(120, 213)
+
+[node name="TreePotted" type="Sprite2D" parent="duixiang/Tree" unique_id=1252805432]
+position = Vector2(-12, 15)
+texture = ExtResource("9_2f6o2")
+
+[node name="TreePotted2" type="Sprite2D" parent="duixiang/Tree" unique_id=1514869057]
+position = Vector2(-63, 15)
+texture = ExtResource("9_2f6o2")
+
+[node name="House3" type="Sprite2D" parent="duixiang" unique_id=1845644894]
+position = Vector2(94, 26)
+texture = ExtResource("13_l4p3q")
+
+[node name="BOX" type="Node" parent="duixiang" unique_id=470318656]
+
+[node name="Box1" type="Sprite2D" parent="duixiang/BOX" unique_id=640524976]
+position = Vector2(-185, 58)
+texture = ExtResource("15_i4san")
+
+[node name="Box5" type="Sprite2D" parent="duixiang/BOX" unique_id=740603541]
+position = Vector2(-149, 47)
+texture = ExtResource("13_630u7")
+
+[node name="Box2" type="Sprite2D" parent="duixiang/BOX" unique_id=1890170149]
+position = Vector2(-142, 55)
+texture = ExtResource("14_l4p3q")
+
+[node name="Box3" type="Sprite2D" parent="duixiang/BOX" unique_id=1415978710]
+position = Vector2(-179, 49)
+texture = ExtResource("13_630u7")
+
+[node name="Box4" type="Sprite2D" parent="duixiang/BOX" unique_id=1309310381]
+position = Vector2(-156, 55)
+texture = ExtResource("15_i4san")
+
+[node name="Box6" type="Sprite2D" parent="duixiang/BOX" unique_id=1936397151]
+position = Vector2(-172, 58)
+texture = ExtResource("14_l4p3q")
+
+[node name="Light" type="Node" parent="duixiang" unique_id=274100195]
+
+[node name="Light" type="Sprite2D" parent="duixiang/Light" unique_id=1871369249]
+position = Vector2(111, 116)
+texture = ExtResource("12_2f6o2")
+
+[node name="Light2" type="Sprite2D" parent="duixiang/Light" unique_id=547265933]
+position = Vector2(6, 116)
+texture = ExtResource("12_2f6o2")
+
+[node name="Light3" type="Sprite2D" parent="duixiang/Light" unique_id=1615568281]
+position = Vector2(-144, 116)
+texture = ExtResource("12_2f6o2")
+
+[node name="Light4" type="Sprite2D" parent="duixiang/Light" unique_id=1442237765]
+position = Vector2(-133, -93)
+scale = Vector2(1.5666667, 1.5666667)
+texture = ExtResource("12_2f6o2")
+
+[node name="lubiao" type="Node" parent="duixiang" unique_id=1472908950]
+
+[node name="Traffic" type="Sprite2D" parent="duixiang/lubiao" unique_id=1231519135]
+position = Vector2(-31, -85)
+texture = ExtResource("11_821r2")
+
+[node name="Traffic2" type="Sprite2D" parent="duixiang/lubiao" unique_id=166439872]
+position = Vector2(55, 57)
+texture = ExtResource("11_821r2")
+
+[node name="Sign" type="Sprite2D" parent="duixiang/lubiao" unique_id=1603741205]
+position = Vector2(132, -86)
+texture = ExtResource("8_tlu8l")
+
+[node name="RedCar" type="Sprite2D" parent="duixiang/lubiao" unique_id=1897920506]
+position = Vector2(-110, 64)
+texture = ExtResource("10_pnngn")
+
+[node name="Taxi" type="Sprite2D" parent="duixiang/lubiao" unique_id=205310959]
+position = Vector2(145, 62)
+texture = ExtResource("9_weioy")
+
+[node name="GreenCar" type="Sprite2D" parent="duixiang/lubiao" unique_id=1361147482]
+position = Vector2(177, 63)
+texture = ExtResource("16_lbxwn")
+
+[node name="Line2" type="Sprite2D" parent="duixiang" unique_id=1075107122]
+position = Vector2(-160, 27)
+texture = ExtResource("7_upatt")
+
+[node name="zuobiao" type="Node2D" parent="." unique_id=909990154]
+
+[node name="Marker2D" type="Marker2D" parent="zuobiao" unique_id=1939111179]
+position = Vector2(200, 2)
+
+[node name="Marker2D7" type="Marker2D" parent="zuobiao" unique_id=1868028293]
+position = Vector2(202, 164)
+
+[node name="Marker2D2" type="Marker2D" parent="zuobiao" unique_id=264904957]
+position = Vector2(-186, 116)
+
+[node name="Marker2D3" type="Marker2D" parent="zuobiao" unique_id=480164062]
+position = Vector2(-202, -51)
+
+[node name="Marker2D4" type="Marker2D" parent="zuobiao" unique_id=769589043]
+position = Vector2(-200, -23)
+
+[node name="Marker2D5" type="Marker2D" parent="zuobiao" unique_id=704192513]
+position = Vector2(202, 141)
+
+[node name="Marker2D6" type="Marker2D" parent="zuobiao" unique_id=398026202]
+position = Vector2(-184, 94)
+
+[node name="Marker2D8" type="Marker2D" parent="zuobiao" unique_id=1254949890]
+position = Vector2(208, -117)
+
+[node name="Marker2D9" type="Marker2D" parent="zuobiao" unique_id=1811302061]
+position = Vector2(208, -95)
+
+[node name="PlayerStart" type="Marker2D" parent="." unique_id=1419337670]
+position = Vector2(-101, 209)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1859982892]
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=754471723]
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.02
+anchor_right = 0.5
+anchor_bottom = 25.0
+offset_left = -24.0
+offset_right = 24.0
+offset_bottom = 23.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("23_2f6o2")
+theme_override_font_sizes/font_size = 30
+text = "Time:"
+horizontal_alignment = 1
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=146749412]
+stream = ExtResource("24_630u7")
+volume_db = -10.0
+autoplay = true
+parameters/looping = true
+
+[connection signal="body_entered" from="Finished" to="Finished" method="_on_body_entered"]
+[connection signal="timeout" from="Timer/carTimer" to="." method="_on_timer_timeout"]
+[connection signal="timeout" from="Timer/yunxingTimer" to="." method="_on_yunxing_timer_timeout"]

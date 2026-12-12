@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://ckkwfi5s1omru"]
+
+[ext_resource type="Script" uid="uid://b4tufsudw4pde" path="res://car_yellow.gd" id="1_ameh4"]
+[ext_resource type="Texture2D" uid="uid://b3uholy7y7uw4" path="res://1 Frogger - 青蛙过河/课程素材/graphics/cars/yellow.png" id="1_dn5kg"]
+[ext_resource type="AudioStream" uid="uid://cqdbyj5tiv838" path="res://1 Frogger - 青蛙过河/课程素材/audio/car.mp3" id="3_x6prk"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_s2xhk"]
+size = Vector2(20, 14)
+
+[node name="car_yellow" type="Area2D" unique_id=752866178]
+collision_layer = 6
+collision_mask = 2
+script = ExtResource("1_ameh4")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=779777076]
+texture = ExtResource("1_dn5kg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=631823984]
+position = Vector2(0, 2)
+shape = SubResource("RectangleShape2D_s2xhk")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=224645961]
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=437958337]
+stream = ExtResource("3_x6prk")
+volume_db = -30.0
+autoplay = true
+max_distance = 100.0
+parameters/looping = true
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]

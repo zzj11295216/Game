@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://3xcauy4iaxa8"]
+
+[ext_resource type="Texture2D" uid="uid://cuawl0vmxb3es" path="res://1 Frogger - 青蛙过河/课程素材/graphics/objects/house1.png" id="1_metfq"]
+[ext_resource type="Texture2D" uid="uid://coegyvbs543c2" path="res://1 Frogger - 青蛙过河/课程素材/graphics/objects/house2.png" id="2_6syyc"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_s2xhk"]
+size = Vector2(84.5, 75.75)
+
+[node name="House" type="StaticBody2D" unique_id=974971212]
+
+[node name="House1" type="Sprite2D" parent="." unique_id=2137130505]
+texture = ExtResource("1_metfq")
+
+[node name="House2" type="Sprite2D" parent="." unique_id=1269896450]
+position = Vector2(106, -17)
+texture = ExtResource("2_6syyc")
+
+[node name="H1" type="CollisionShape2D" parent="." unique_id=2045883621]
+position = Vector2(-0.75, 0)
+shape = SubResource("RectangleShape2D_s2xhk")
+
+[node name="H2" type="CollisionShape2D" parent="." unique_id=37481390]
+position = Vector2(105, 2)
+shape = SubResource("RectangleShape2D_s2xhk")
